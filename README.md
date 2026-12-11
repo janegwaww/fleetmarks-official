@@ -1,2 +1,44 @@
-# fleetmarks-official
-fleetmarks official rep
+# FleetMarks Official Site
+
+Official GitHub Pages website and bilingual (English / 中文) Help Guide for **FleetMarks** — a visual Chrome bookmark manager and local-first bookmark graph extension.
+
+- **Website:** `https://janegwaww.github.io/fleetmarks-official/`
+- **Help Guide:** `https://janegwaww.github.io/fleetmarks-official/help.html`
+
+## Project Structure
+
+```text
+.
+├── .nojekyll            # Bypass Jekyll processing on GitHub Pages
+├── index.html           # Official FleetMarks landing page
+├── help.html            # Illustrated 4-step Help & User Guide
+├── 404.html             # GitHub Pages fallback page
+└── assets/
+    ├── favicon.svg      # FleetMarks SVG brand icon & favicon
+    ├── css/styles.css   # Shared responsive styles
+    ├── js/main.js       # Bilingual (EN/中文) switcher, workflow tabs, lightbox
+    └── help/            # Product & help illustrations
+```
+
+## GitHub Pages Deployment
+
+This repository is configured as a zero-build static site at the repository root:
+
+1. Push the `master` branch to GitHub.
+2. Open **Settings → Pages** in the repository.
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Select branch **`master`** and folder **`/ (root)`**, then click **Save**.
+
+## Local Preview
+
+Serve the repository root with any static HTTP server:
+
+```bash
+python3 -m http.server 8080
+```
+
+Then open `http://localhost:8080/` (or `http://localhost:8080/help.html`) in your browser. Append `?lang=zh` or `?lang=en` to force a specific language.
+
+## License
+
+[MIT](LICENSE)
