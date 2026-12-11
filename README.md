@@ -4,6 +4,7 @@ Official GitHub Pages website and bilingual (English / 中文) Help Guide for **
 
 - **Website:** `https://janegwaww.github.io/fleetmarks-official/`
 - **Help Guide:** `https://janegwaww.github.io/fleetmarks-official/help.html`
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/fleetmarks/fjbndejcdmoakifmbilbjnnooiamophd
 
 ## Project Structure
 

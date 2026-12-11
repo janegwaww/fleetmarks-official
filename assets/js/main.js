@@ -14,7 +14,7 @@
       "nav.privacy": "Privacy",
       "nav.faq": "FAQ",
       "nav.help": "Help Guide",
-      "nav.github": "GitHub",
+      "nav.webstore": "Chrome Web Store",
       "nav.menuLabel": "Toggle navigation menu",
 
       // Hero
@@ -23,9 +23,9 @@
       "hero.titleHighlight": "living visual graph",
       "hero.subtitle":
         "Save any page in one click, organize with effortless tags, search instantly, and explore how your bookmarks connect — all kept safely in your browser.",
+      "hero.ctaWebstore": "Add to Chrome",
       "hero.ctaGuide": "Read the 4-Step Guide",
       "hero.ctaFeatures": "Explore Features",
-      "hero.ctaGithub": "View on GitHub",
       "hero.showcaseAlt": "FleetMarks Bookmark Graph workspace showing connected tag hubs and node inspector",
       "hero.showcaseCaption": "FleetMarks Bookmark Graph — switch between Graph & List views and inspect linked clusters",
       "hero.legendPath": "Selected path",
@@ -111,14 +111,15 @@
       // CTA
       "cta.title": "Ready to map your bookmarks?",
       "cta.desc":
-        "Explore the full illustrated Help Guide or visit the official FleetMarks repository on GitHub.",
+        "Install FleetMarks from the Chrome Web Store or explore the full illustrated Help Guide.",
+      "cta.btnWebstore": "Install from Chrome Web Store",
       "cta.btnHelp": "View Help Guide",
-      "cta.btnGithub": "Visit GitHub Repository",
 
       // Footer
       "footer.tagline": "Visual bookmark manager and knowledge graph for Chrome.",
       "footer.home": "Home",
       "footer.help": "Help Guide",
+      "footer.webstore": "Chrome Web Store",
       "footer.github": "GitHub",
       "footer.license": "MIT License",
       "footer.copyright": "© 2023–2026 JaneGwaww · FleetMarks",
@@ -193,7 +194,7 @@
       "nav.privacy": "隐私与特性",
       "nav.faq": "常见问题",
       "nav.help": "帮助指南",
-      "nav.github": "GitHub",
+      "nav.webstore": "Chrome 商店",
       "nav.menuLabel": "切换导航菜单",
 
       // Hero
@@ -202,9 +203,9 @@
       "hero.titleHighlight": "可视化图谱管理书签",
       "hero.subtitle":
         "一键收藏当前网页，用多标签轻松归类，毫秒级检索已保存内容，并通过交互式图谱发现书签之间的关联——所有数据安全保存在本地浏览器中。",
+      "hero.ctaWebstore": "添加到 Chrome",
       "hero.ctaGuide": "查看 4 步使用指南",
       "hero.ctaFeatures": "探索核心功能",
-      "hero.ctaGithub": "访问 GitHub",
       "hero.showcaseAlt": "FleetMarks 书签图谱工作台，展示标签节点群组与右侧节点详情面板",
       "hero.showcaseCaption": "FleetMarks 书签图谱 — 自由切换图谱与列表视图，点击节点即可查看关联群组",
       "hero.legendPath": "当前选中路径",
@@ -288,14 +289,15 @@
 
       // CTA
       "cta.title": "准备好构建你的书签图谱了吗？",
-      "cta.desc": "查看完整图文使用指南，或前往 GitHub 访问 FleetMarks 官方仓库。",
+      "cta.desc": "前往 Chrome 网上应用店安装 FleetMarks，或查看完整图文使用指南。",
+      "cta.btnWebstore": "前往 Chrome 商店安装",
       "cta.btnHelp": "查看帮助指南",
-      "cta.btnGithub": "访问 GitHub 仓库",
 
       // Footer
       "footer.tagline": "面向 Chrome 的可视化书签管理与知识图谱扩展。",
       "footer.home": "首页",
       "footer.help": "帮助指南",
+      "footer.webstore": "Chrome 商店",
       "footer.github": "GitHub",
       "footer.license": "MIT 开源协议",
       "footer.copyright": "© 2023–2026 JaneGwaww · FleetMarks",
