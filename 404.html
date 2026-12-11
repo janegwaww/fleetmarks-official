@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Page Not Found — FleetMarks</title>
   <meta name="theme-color" content="#1d4ed8">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <style>
     :root {
       --primary: #1d4ed8;
@@ -88,7 +89,7 @@
     <p id="nf-desc">The page you are looking for does not exist or may have moved.</p>
     <div class="actions">
       <a id="nf-home" class="btn btn-primary" href="./">Back to Home</a>
-      <a id="nf-help" class="btn" href="./help.html">Open Help Guide</a>
+      <a id="nf-help" class="btn" href="./help/">Open Help Guide</a>
     </div>
   </main>
   <script>
@@ -97,7 +98,7 @@
         ? "/fleetmarks-official/"
         : "/";
       document.getElementById("nf-home").href = base;
-      document.getElementById("nf-help").href = base + "help.html";
+      document.getElementById("nf-help").href = base + "help/";
 
       let lang = "en";
       try {

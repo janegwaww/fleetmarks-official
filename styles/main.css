@@ -674,6 +674,11 @@ button {
   gap: 8px;
 }
 
+.section-footer-cta {
+  text-align: center;
+  margin-top: 32px;
+}
+
 /* Highlights / Privacy Strip */
 .highlights-grid {
   display: grid;

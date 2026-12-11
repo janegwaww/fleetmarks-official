@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-base=".">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +11,7 @@
   <meta property="og:image" content="assets/help/advantage_3_intuitive_graph.jpeg">
   <meta name="theme-color" content="#1d4ed8">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="styles/main.css">
 </head>
 <body data-title-key="meta.homeTitle">
   <header class="site-header">
@@ -26,7 +26,7 @@
         <a href="#how-it-works" data-i18n="nav.howItWorks">How It Works</a>
         <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
-        <a href="help.html" data-i18n="nav.help">Help Guide</a>
+        <a href="help/" data-i18n="nav.help">Help Guide</a>
       </nav>
 
       <div class="header-actions">
@@ -86,7 +86,7 @@
             </svg>
             <span data-i18n="hero.ctaWebstore">Add to Chrome</span>
           </a>
-          <a class="btn btn-secondary" href="help.html" data-i18n="hero.ctaGuide">Read the 4-Step Guide</a>
+          <a class="btn btn-secondary" href="help/" data-i18n="hero.ctaGuide">Read the 4-Step Guide</a>
           <a class="btn btn-secondary" href="#how-it-works" data-i18n="hero.ctaFeatures">Explore Features</a>
         </div>
 
@@ -264,8 +264,8 @@
           </div>
         </div>
 
-        <div style="text-align: center; margin-top: 32px;">
-          <a class="btn btn-secondary" href="help.html" data-i18n="flow.fullGuide">Open detailed Help Guide →</a>
+        <div class="section-footer-cta">
+          <a class="btn btn-secondary" href="help/" data-i18n="flow.fullGuide">Open detailed Help Guide →</a>
         </div>
       </div>
     </section>
@@ -405,7 +405,7 @@
           </p>
           <div class="cta-actions">
             <a class="btn btn-white" href="https://chromewebstore.google.com/detail/fleetmarks/fjbndejcdmoakifmbilbjnnooiamophd" target="_blank" rel="noopener noreferrer" data-i18n="cta.btnWebstore">Install from Chrome Web Store</a>
-            <a class="btn btn-outline-white" href="help.html" data-i18n="cta.btnHelp">View Help Guide</a>
+            <a class="btn btn-outline-white" href="help/" data-i18n="cta.btnHelp">View Help Guide</a>
           </div>
         </div>
       </div>
@@ -424,7 +424,7 @@
 
       <div class="footer-links">
         <a href="index.html" data-i18n="footer.home">Home</a>
-        <a href="help.html" data-i18n="footer.help">Help Guide</a>
+        <a href="help/" data-i18n="footer.help">Help Guide</a>
         <a href="https://chromewebstore.google.com/detail/fleetmarks/fjbndejcdmoakifmbilbjnnooiamophd" target="_blank" rel="noopener noreferrer" data-i18n="footer.webstore">Chrome Web Store</a>
         <a href="https://github.com/janegwaww/fleetmarks-official" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a>
         <a href="https://github.com/janegwaww/fleetmarks-official/blob/master/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footer.license">MIT License</a>
@@ -442,6 +442,8 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js" defer></script>
+  <script src="scripts/i18n/en.js" defer></script>
+  <script src="scripts/i18n/zh.js" defer></script>
+  <script src="scripts/app.js" defer></script>
 </body>
 </html>

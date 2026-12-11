@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://janegwaww.github.io/fleetmarks-official/sitemap.xml
