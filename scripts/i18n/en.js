@@ -4,11 +4,15 @@ window.FLEETMARKS_I18N.en = {
   // Meta titles
   "meta.homeTitle": "FleetMarks — Visual Bookmark Manager & Knowledge Graph for Chrome",
   "meta.helpTitle": "Help & User Guide — FleetMarks",
+  "meta.termsTitle": "Terms of Service — FleetMarks",
+  "meta.privacyTitle": "Privacy Policy — FleetMarks",
+  "meta.refundTitle": "Refund Policy — FleetMarks",
   "meta.notFoundTitle": "Page Not Found — FleetMarks",
 
   // Navigation
   "nav.advantages": "Advantages",
   "nav.howItWorks": "How It Works",
+  "nav.pricing": "Pricing",
   "nav.privacy": "Privacy",
   "nav.faq": "FAQ",
   "nav.help": "Help Guide",
@@ -81,13 +85,44 @@ window.FLEETMARKS_I18N.en = {
   "hl.title": "Everything you need, nothing in your way",
   "hl.subtitle": "Clean Chrome Manifest V3 architecture tailored for developers, researchers, and everyday readers.",
   "hl.1.title": "Zero Account Lock-In",
-  "hl.1.desc": "Start using FleetMarks immediately after installing — no sign-up walls or subscriptions.",
+  "hl.1.desc": "Core local bookmarking works immediately with no account required — upgrade to optional Pro cloud sync anytime.",
   "hl.2.title": "Multi-Tag Organization",
   "hl.2.desc": "Unlike rigid bookmark folders, one bookmark can belong to multiple overlapping tags at once.",
   "hl.3.title": "Graph & List Views",
   "hl.3.desc": "Switch effortlessly between spatial cluster exploration and a fast searchable list.",
   "hl.4.title": "One-Click Export",
-  "hl.4.desc": "Export your bookmarks anytime from the graph workspace so your data is always portable.",
+  "hl.4.desc": "Export your bookmarks anytime in HTML, Markdown, CSV, or JSON so your data is always portable.",
+
+  // Pricing
+  "pricing.eyebrow": "Pricing",
+  "pricing.title": "Simple, transparent pricing",
+  "pricing.subtitle":
+    "Core local bookmarking, multi-tagging, search, Dark Theme, and Bookmark Graph are free forever. Upgrade to FleetMarks Pro for cross-device cloud sync, bookmark analysis, and multi-format export.",
+  "pricing.popular": "Most Popular",
+  "pricing.free.name": "Free",
+  "pricing.free.tagline": "Great to start organizing locally",
+  "pricing.free.period": "forever",
+  "pricing.free.cta": "Start Free",
+  "pricing.lifetime.name": "Lifetime Pro",
+  "pricing.lifetime.badge": "One-time payment",
+  "pricing.lifetime.tagline": "Pay once, own Pro forever — no subscription",
+  "pricing.lifetime.period": "one-time",
+  "pricing.lifetime.cta": "Get Lifetime Pro — $9.99",
+  "pricing.annual.name": "Pro Annual",
+  "pricing.annual.badge": "~$0.33/mo",
+  "pricing.annual.tagline": "Annual subscription, cancel anytime",
+  "pricing.annual.period": "/year",
+  "pricing.annual.cta": "Get Pro Annual — $3.99/yr",
+  "pricing.feat.graph": "Save bookmarks & explore Bookmark Graph",
+  "pricing.feat.search": "Instant bookmark & multi-tag search",
+  "pricing.feat.darkTheme": "Light & Dark theme",
+  "pricing.feat.cloud": "Cloud sync across devices",
+  "pricing.feat.analysis": "Bookmarks analysis",
+  "pricing.feat.export": "Multi-format export & import (MD, CSV, JSON, HTML)",
+  "pricing.noteDelivery":
+    "Instant digital delivery: after checkout, FleetMarks Pro is automatically activated on your Cloud Sync account email inside the browser extension. Payments are securely processed by our Merchant of Record, Creem.",
+  "pricing.noteGuarantee": "14-day money-back guarantee.",
+  "pricing.noteSupport": "Questions? Email",
 
   // FAQ
   "faq.eyebrow": "FAQ",
@@ -95,7 +130,7 @@ window.FLEETMARKS_I18N.en = {
   "faq.subtitle": "Quick answers about how FleetMarks stores data, organizes tags, and works in Chrome.",
   "faq.1.q": "Where are my bookmarks stored?",
   "faq.1.a":
-    "FleetMarks stores your bookmarks and tags locally inside your browser. Your browsing data is never uploaded to external servers, and you can export your bookmarks at any time.",
+    "By default, FleetMarks stores your bookmarks and tags locally inside your browser with zero external uploads. If you upgrade to FleetMarks Pro and turn on optional Cloud Sync, your bookmark snapshots are synced to your Cloud Sync account across devices.",
   "faq.2.q": "How is tagging better than traditional bookmark folders?",
   "faq.2.a":
     "Folders force every link into a single rigid path. With FleetMarks tags, a resource like a React repository can carry both Front-end and OpenSource tags and appear in both graph clusters simultaneously.",
@@ -105,6 +140,12 @@ window.FLEETMARKS_I18N.en = {
   "faq.4.q": "Can I remove a saved page or edit its tags later?",
   "faq.4.a":
     "Yes. Re-open the popup on any saved page to click Remove, remove a tag chip with its × button, add new tags, or edit tags directly inside the Bookmark Graph Node Inspector.",
+  "faq.5.q": "How is FleetMarks Pro delivered after purchase?",
+  "faq.5.a":
+    "Immediately after checkout, your Pro Annual ($3.99/year) or Lifetime Pro ($9.99 one-time) entitlement is linked to your account email. Sign in inside FleetMarks Settings → Cloud Sync using that email to unlock all Pro features instantly.",
+  "faq.6.q": "How do cancellations, refunds, and support work?",
+  "faq.6.a":
+    "Annual subscriptions can be canceled anytime before renewal with no extra fees, and all Pro purchases are backed by a 14-day refund policy. For billing, cancellation, or technical support, email tiglapiles@gmail.com.",
 
   // CTA
   "cta.title": "Ready to map your bookmarks?",
@@ -114,9 +155,14 @@ window.FLEETMARKS_I18N.en = {
   "cta.btnHelp": "View Help Guide",
 
   // Footer
-  "footer.tagline": "Visual bookmark manager and knowledge graph for Chrome.",
+  "footer.tagline": "Visual bookmark manager and knowledge graph for Chrome & Firefox.",
+  "footer.supportLabel": "Support:",
   "footer.home": "Home",
+  "footer.pricing": "Pricing",
   "footer.help": "Help Guide",
+  "footer.terms": "Terms of Service",
+  "footer.privacy": "Privacy Policy",
+  "footer.refund": "Refund Policy",
   "footer.webstore": "Chrome Web Store",
   "footer.github": "GitHub",
   "footer.license": "MIT License",
@@ -172,6 +218,103 @@ window.FLEETMARKS_I18N.en = {
   "help.s4.b2": "Click any Tag hub in the sidebar or canvas to highlight its connected bookmark cluster.",
   "help.s4.b3": "Select any bookmark node to inspect its URL, edit tags, open the tab, or export your bookmarks.",
   "help.s4.alt": "Close-up of the Open Graph button in the FleetMarks popup",
+
+  // Terms of Service
+  "terms.title": "Terms of Service",
+  "terms.updated": "Last updated: December 22, 2026",
+  "terms.intro":
+    "Welcome to FleetMarks. These Terms of Service govern your use of the FleetMarks browser extension, optional Cloud Sync service, and website operated by JaneGwaww (“FleetMarks”, “we”, “our”). By installing or using FleetMarks, you agree to these Terms.",
+  "terms.s1.title": "1. Description of Service",
+  "terms.s1.p1":
+    "FleetMarks is a local-first bookmark manager and knowledge graph extension for Chrome and Firefox. Core bookmarking, multi-tag organization, instant search, Bookmark Graph and List views, and Light/Dark themes are available free of charge.",
+  "terms.s1.p2":
+    "Optional paid plans under FleetMarks Pro unlock additional capabilities including cross-device Cloud Sync, bookmark analysis, and multi-format export and import (Markdown, CSV, JSON, and HTML).",
+  "terms.s2.title": "2. Plans, Pricing & Billing",
+  "terms.s2.li1":
+    "Free Plan ($0 forever): Local bookmarking, tagging, instant search, Bookmark Graph, and Light/Dark themes.",
+  "terms.s2.li2":
+    "Pro Annual ($3.99/year): Recurring annual subscription that automatically renews each year unless canceled before the renewal date. You may cancel anytime with no penalty, and Pro access continues through the end of your current billing period.",
+  "terms.s2.li3":
+    "Lifetime Pro ($9.99 one-time payment): A single non-recurring payment granting permanent access to FleetMarks Pro features for the lifetime of the product.",
+  "terms.s2.p1":
+    "All payments, invoicing, and applicable tax handling are securely processed by our Merchant of Record, Creem (creem.io). Prices are listed in USD unless stated otherwise at checkout.",
+  "terms.s3.title": "3. Digital Delivery & Account Activation",
+  "terms.s3.p1":
+    "FleetMarks Pro is a digital software upgrade delivered immediately upon successful checkout. Your Pro entitlement is linked to your FleetMarks Cloud Sync account email. Signing in with that email inside FleetMarks Settings activates Pro features across your devices.",
+  "terms.s4.title": "4. Refunds & Cancellations",
+  "terms.s4.p1":
+    "Both Pro Annual and Lifetime Pro purchases are covered by our 14-day Refund Policy. For full details on cancellations and refund requests, please review our",
+  "terms.s5.title": "5. Acceptable Use",
+  "terms.s5.p1":
+    "You agree not to abuse, disrupt, reverse-engineer, or attempt unauthorized access to the FleetMarks Cloud Sync infrastructure, or use the service for unlawful purposes. We reserve the right to suspend accounts that intentionally abuse server resources or violate applicable law.",
+  "terms.s6.title": "6. Ownership & Your Data",
+  "terms.s6.p1":
+    "You retain full ownership of all bookmarks, tags, and content you save in FleetMarks. You may export your data at any time. FleetMarks software, branding, and visual assets remain the intellectual property of JaneGwaww, subject to any applicable open-source licenses.",
+  "terms.s7.title": "7. Disclaimer & Limitation of Liability",
+  "terms.s7.p1":
+    "FleetMarks is provided on an “as is” and “as available” basis without warranties of any kind, whether express or implied. To the maximum extent permitted by law, JaneGwaww shall not be liable for any indirect, incidental, or consequential damages arising from your use of the extension or sync service. Our total liability for any claim relating to a paid plan will not exceed the amount you paid for FleetMarks Pro in the 12 months preceding the claim.",
+  "terms.s8.title": "8. Changes to These Terms",
+  "terms.s8.p1":
+    "We may update these Terms periodically as FleetMarks evolves. Material changes will be reflected by updating the “Last updated” date at the top of this page. Continued use of the service after changes take effect constitutes acceptance of the revised Terms.",
+  "terms.s9.title": "9. Contact Us",
+  "terms.s9.p1":
+    "If you have any questions about these Terms of Service or your FleetMarks Pro plan, please contact us at:",
+
+  // Privacy Policy
+  "privacy.title": "Privacy Policy",
+  "privacy.updated": "Last updated: December 22, 2026",
+  "privacy.intro":
+    "FleetMarks is built with a local-first privacy architecture. This Privacy Policy explains what data the FleetMarks browser extension, optional Cloud Sync service, and website handle, and how you stay in control of your information.",
+  "privacy.s1.title": "1. Local-First Data Storage (Default Mode)",
+  "privacy.s1.p1":
+    "By default, all bookmarks, tags, theme choices, and language preferences stay strictly inside your browser’s local storage and native browser bookmarks API. We do not collect browsing history, do not run third-party analytics trackers inside the extension, and do not transmit your bookmarks to any external server unless you explicitly sign in to optional Cloud Sync.",
+  "privacy.s2.title": "2. Optional Cloud Sync & Pro Accounts",
+  "privacy.s2.p1":
+    "If you choose to sign in to FleetMarks Cloud Sync or purchase FleetMarks Pro, we collect only the minimum information required to operate those features:",
+  "privacy.s2.li1":
+    "Email address: Used to send one-time sign-in verification codes, link your Pro Annual or Lifetime entitlement, and provide customer support.",
+  "privacy.s2.li2":
+    "Bookmark snapshots: When you trigger a cloud sync, backup, or cloud export, your FleetMarks bookmark and tag snapshot is transmitted over HTTPS and stored on our sync backend solely to synchronize and restore your bookmarks across your devices.",
+  "privacy.s3.title": "3. Payment Processing",
+  "privacy.s3.p1":
+    "Payments for FleetMarks Pro are handled by our Merchant of Record, Creem (creem.io). FleetMarks never sees or stores your credit card number or full payment credentials. Creem shares only your purchase email, plan tier (Annual or Lifetime), and subscription status so we can activate your Pro access.",
+  "privacy.s4.title": "4. Browser Permissions",
+  "privacy.s4.p1":
+    "FleetMarks requests only the browser permissions necessary for its core features: bookmarks (to read and organize your saved links and tags), activeTab (to capture the current tab title and URL when you click the icon), favicon (to display site icons), contextMenus (for right-click “Save As Bookmark”), and storage (to save your local settings).",
+  "privacy.s5.title": "5. Data Sharing & Selling",
+  "privacy.s5.p1":
+    "We do not sell, rent, or trade your personal information or bookmarks to third parties. Data is shared only with infrastructure providers strictly required to deliver the service (such as Cloudflare Workers for Cloud Sync and Creem for payment processing).",
+  "privacy.s6.title": "6. Data Retention & Deletion",
+  "privacy.s6.p1":
+    "Local browser data can be cleared or uninstalled at any time via your browser. If you use Cloud Sync and wish to delete your account email and stored cloud bookmark snapshots, email",
+  "privacy.s6.p2": "and we will permanently delete your cloud data within 7 business days.",
+  "privacy.s7.title": "7. Changes to This Policy",
+  "privacy.s7.p1":
+    "We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.",
+  "privacy.s8.title": "8. Contact Us",
+  "privacy.s8.p1": "For privacy questions or data deletion requests, please email:",
+
+  // Refund Policy
+  "refund.title": "Refund Policy",
+  "refund.updated": "Last updated: December 22, 2026",
+  "refund.intro":
+    "We want you to be confident trying FleetMarks Pro. All paid orders—both Pro Annual ($3.99/year) and Lifetime Pro ($9.99 one-time)—are backed by a straightforward 14-day refund policy.",
+  "refund.s1.title": "1. 14-Day Money-Back Guarantee",
+  "refund.s1.p1":
+    "If you are not satisfied with FleetMarks Pro for any reason, you may request a full refund within 14 calendar days of your purchase date. Upon approval, your refund is issued back to your original payment method via our Merchant of Record, Creem, and Pro access on the associated account is deactivated.",
+  "refund.s2.title": "2. Subscription Cancellations (Pro Annual)",
+  "refund.s2.p1":
+    "You can cancel your Pro Annual ($3.99/year) subscription at any time before your next billing date through the customer portal link in your Creem receipt email, or by contacting our support email below. After cancellation, you will not be charged again and your Pro features remain active until the end of your paid billing period.",
+  "refund.s3.title": "3. How to Request a Refund",
+  "refund.s3.li1": "Email tiglapiles@gmail.com within 14 days of purchase.",
+  "refund.s3.li2": "Include the email address used at checkout and your Creem order or receipt number.",
+  "refund.s3.li3":
+    "We respond within 2 business days. Approved refunds typically appear on your statement within 5–10 business days depending on your bank or card issuer.",
+  "refund.s4.title": "4. Billing Issues & Duplicate Charges",
+  "refund.s4.p1":
+    "If you believe you were billed in error or experienced a duplicate charge—even outside the 14-day window—please reach out to us immediately and we will investigate and resolve it promptly.",
+  "refund.s5.title": "5. Contact Support",
+  "refund.s5.p1": "For refund requests, subscription cancellations, or billing questions, contact:",
 
   // 404 Page
   "nf.title": "Page not found",
