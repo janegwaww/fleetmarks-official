@@ -2,7 +2,7 @@ window.FLEETMARKS_I18N = window.FLEETMARKS_I18N || {};
 
 window.FLEETMARKS_I18N.zh = {
   // Meta titles
-  "meta.homeTitle": "FleetMarks — 可视化 Chrome 书签管理与知识图谱扩展",
+  "meta.homeTitle": "FleetMarks — 跨浏览器可视化书签管理与知识图谱扩展（Chrome / Firefox / Edge / Brave）",
   "meta.helpTitle": "帮助与使用指南 — FleetMarks",
   "meta.termsTitle": "服务条款 — FleetMarks",
   "meta.privacyTitle": "隐私政策 — FleetMarks",
@@ -12,27 +12,40 @@ window.FLEETMARKS_I18N.zh = {
   // Navigation
   "nav.advantages": "核心优势",
   "nav.howItWorks": "使用流程",
+  "nav.browsers": "支持浏览器",
   "nav.pricing": "定价方案",
   "nav.privacy": "隐私与特性",
   "nav.faq": "常见问题",
   "nav.help": "帮助指南",
+  "nav.install": "安装扩展",
+  "nav.installMenuLabel": "选择浏览器安装 FleetMarks",
   "nav.webstore": "Chrome 商店",
+  "nav.firefoxAddons": "Firefox 附加组件",
+  "nav.edgeAddons": "Edge 加载项",
   "nav.menuLabel": "切换导航菜单",
 
   // Hero
-  "hero.badge": "Chrome 扩展 · 本地优先的书签知识图谱",
+  "hero.badge": "Chrome · Firefox · Firefox Android · Edge · Brave · Chromium",
   "hero.titlePrefix": "用直观的",
   "hero.titleHighlight": "可视化图谱管理书签",
   "hero.subtitle":
-    "一键收藏当前网页，用多标签轻松归类，毫秒级检索已保存内容，并通过交互式图谱发现书签之间的关联——所有数据安全保存在本地浏览器中。",
+    "一键收藏当前网页，用多标签轻松归类，毫秒级检索已保存内容，并通过交互式图谱发现书签之间的关联——支持主流桌面与移动端浏览器，所有数据安全保存在本地。",
   "hero.ctaWebstore": "添加到 Chrome",
+  "hero.ctaFirefox": "添加到 Firefox",
+  "hero.ctaFirefoxAndroid": "添加到 Firefox Android",
+  "hero.ctaEdge": "添加到 Edge",
+  "hero.ctaBrave": "添加到 Brave",
+  "hero.ctaChromium": "安装浏览器扩展",
   "hero.ctaGuide": "查看 4 步使用指南",
+  "hero.ctaBrowsers": "查看全部浏览器",
   "hero.ctaFeatures": "探索核心功能",
+  "hero.availableOn": "支持平台",
+  "hero.chromiumMore": "+ 其他 Chromium",
   "hero.showcaseAlt": "FleetMarks 书签图谱工作台，展示标签节点群组与右侧节点详情面板",
   "hero.showcaseCaption": "FleetMarks 书签图谱 — 自由切换图谱与列表视图，点击节点即可查看关联群组",
   "hero.legendPath": "当前选中路径",
   "hero.legendHub": "标签中心节点",
-  "hero.legendLocal": "数据本地存储在 Chrome",
+  "hero.legendLocal": "数据本地存储在浏览器中",
 
   // Advantages section
   "adv.eyebrow": "为什么选择 FleetMarks",
@@ -42,7 +55,7 @@ window.FLEETMARKS_I18N.zh = {
   "adv.1.tag": "01 · 轻量顺手",
   "adv.1.title": "简单易用",
   "adv.1.desc":
-    "点击 Chrome 工具栏图标即可即时保存当前页面，在弹窗内快速增删标签、点选推荐标签或一键打开书签图谱。",
+    "点击浏览器工具栏图标即可即时保存当前页面，在弹窗内快速增删标签、点选推荐标签或一键打开书签图谱。",
   "adv.1.alt": "FleetMarks 弹窗一键保存网页并快捷添加标签",
   "adv.2.tag": "02 · 本地优先",
   "adv.2.title": "数据安全可靠",
@@ -61,8 +74,8 @@ window.FLEETMARKS_I18N.zh = {
   "flow.subtitle": "从收藏链接到漫游你的个人知识网络，每一步操作都流畅自然。",
   "flow.step1.title": "1. 点击图标一键收藏",
   "flow.step1.short": "在浏览器工具栏轻轻一点，立即保存当前标签页。",
-  "flow.step1.caption": "点击固定在 Chrome 工具栏中的 FleetMarks 图标，即可立即收藏当前网页。",
-  "flow.step1.alt": "点击 Chrome 工具栏中的 FleetMarks 图标",
+  "flow.step1.caption": "点击固定在浏览器工具栏中的 FleetMarks 图标，即可立即收藏当前网页。",
+  "flow.step1.alt": "点击浏览器工具栏中的 FleetMarks 图标",
   "flow.step2.title": "2. 在弹窗中添加标签",
   "flow.step2.short": "输入筛选或回车创建新标签，也可直接点选推荐标签。",
   "flow.step2.caption": "数秒完成多标签归类：输入即可筛选已有标签、按回车新建标签，或直接点击下方推荐标签。",
@@ -82,7 +95,7 @@ window.FLEETMARKS_I18N.zh = {
   // Highlights / Privacy Strip
   "hl.eyebrow": "为真实工作流打造",
   "hl.title": "所需皆备，绝不打扰",
-  "hl.subtitle": "基于清晰的 Chrome Manifest V3 架构，适合开发者、研究者与高频阅读者。",
+  "hl.subtitle": "基于清晰的跨浏览器 WebExtension（Manifest V3）架构，适合开发者、研究者与高频阅读者。",
   "hl.1.title": "无需账号绑定",
   "hl.1.desc": "核心本地书签功能安装即用、无需登录，随时可按需升级 Pro 开启云同步。",
   "hl.2.title": "灵活多标签体系",
@@ -91,6 +104,45 @@ window.FLEETMARKS_I18N.zh = {
   "hl.3.desc": "既能以图谱发散浏览知识集群，也能切换至清爽列表快速查阅。",
   "hl.4.title": "随时一键导出",
   "hl.4.desc": "随时导出为 HTML、Markdown、CSV 或 JSON，数据主权始终掌握在你手中。",
+
+  // Supported Browsers Section
+  "browsers.eyebrow": "全平台浏览器支持",
+  "browsers.title": "全面适配你常用的浏览器",
+  "browsers.subtitle":
+    "支持 Chrome、Firefox、Firefox Android、Microsoft Edge、Brave 以及其他 Chromium 内核浏览器；搭配 Pro 云同步即可在桌面与手机间无缝同步。",
+  "browsers.detectedBadge": "当前浏览器",
+  "browsers.mobileBadge": "移动端",
+  "browsers.storeBadgeCws": "Chrome 应用商店",
+  "browsers.storeBadgeAmo": "Firefox 附加组件",
+  "browsers.storeBadgeEdge": "Edge 加载项商店",
+  "browsers.chrome.name": "Google Chrome",
+  "browsers.chrome.desc": "官方 Chrome 网上应用店发布，完整体验书签图谱、多标签归类与即时检索。",
+  "browsers.chrome.cta": "添加到 Chrome",
+  "browsers.firefox.name": "Mozilla Firefox",
+  "browsers.firefox.desc": "原生 Firefox 桌面扩展，已上架 Mozilla 官方附加组件商店，坚持本地优先与隐私保护。",
+  "browsers.firefox.cta": "添加到 Firefox",
+  "browsers.firefoxAndroid.name": "Firefox for Android",
+  "browsers.firefoxAndroid.desc": "在 Android 手机版 Firefox 上随时收藏、打标签和检索网页，并与桌面端同步。",
+  "browsers.firefoxAndroid.cta": "安装到 Firefox Android",
+  "browsers.edge.name": "Microsoft Edge",
+  "browsers.edge.desc": "已上架 Microsoft Edge 官方加载项商店，支持在 Edge 中一键安装使用。",
+  "browsers.edge.cta": "添加到 Edge",
+  "browsers.brave.name": "Brave 浏览器",
+  "browsers.brave.desc": "完美兼容 Brave 浏览器，可直接通过 Chrome 网上应用店安装，零追踪器干扰。",
+  "browsers.brave.cta": "在 Brave 中安装",
+  "browsers.chromium.name": "其他 Chromium 浏览器",
+  "browsers.chromium.desc": "同样适用于 Opera、Vivaldi、Arc、Dia 等所有 Chromium 内核浏览器，通过 Chrome 商店一键安装。",
+  "browsers.chromium.cta": "通过 Chrome 商店安装",
+  "browsers.syncNote":
+    "同时使用多款浏览器，或在桌面与 Android 手机间切换？开启可选的 FleetMarks Pro 云端同步，即可在 Chrome、Firefox、Firefox Android、Edge 与 Brave 间实时同步你的书签与标签。",
+
+  // Install Popover Subtitles
+  "install.chrome.sub": "Chrome 网上应用店",
+  "install.firefox.sub": "Firefox 附加组件（桌面版）",
+  "install.firefoxAndroid.sub": "Firefox 附加组件（Android 版）",
+  "install.edge.sub": "Microsoft Edge 加载项",
+  "install.brave.sub": "通过 Chrome 商店安装",
+  "install.chromium.sub": "Opera、Vivaldi、Arc 等",
 
   // Pricing
   "pricing.eyebrow": "定价方案",
@@ -115,7 +167,7 @@ window.FLEETMARKS_I18N.zh = {
   "pricing.feat.graph": "保存书签并探索交互式书签图谱",
   "pricing.feat.search": "即时书签与多标签检索",
   "pricing.feat.darkTheme": "浅色与深色主题",
-  "pricing.feat.cloud": "跨设备云端同步",
+  "pricing.feat.cloud": "跨浏览器与跨设备云端同步",
   "pricing.feat.analysis": "书签数据分析",
   "pricing.feat.export": "多格式导出与导入（Markdown、CSV、JSON、HTML）",
   "pricing.noteDelivery":
@@ -126,16 +178,16 @@ window.FLEETMARKS_I18N.zh = {
   // FAQ
   "faq.eyebrow": "常见问题",
   "faq.title": "常见问题解答",
-  "faq.subtitle": "快速了解 FleetMarks 的数据存储方式、标签机制与日常使用技巧。",
+  "faq.subtitle": "快速了解 FleetMarks 的浏览器支持、数据存储方式、标签机制与跨设备同步。",
   "faq.1.q": "我的书签数据保存在哪里？",
   "faq.1.a":
-    "默认情况下，FleetMarks 将所有书签和标签保存在你的本地浏览器存储中，不会上传至任何外部服务器。如果你升级至 FleetMarks Pro 并主动开启云同步，书签快照将安全同步至你的云同步账号以实现多设备访问。",
+    "默认情况下，FleetMarks 将所有书签和标签保存在你的本地浏览器存储中，不会上传至任何外部服务器。如果你升级至 FleetMarks Pro 并主动开启云同步，书签快照将安全同步至你的云同步账号以实现跨浏览器和多设备访问。",
   "faq.2.q": "多标签分类相比传统书签文件夹有什么优势？",
   "faq.2.a":
     "传统文件夹只能把链接放进唯一路径，难以兼顾多个主题。使用 FleetMarks 多标签后，例如一个 React 开源项目可以同时拥有 Front-end 和 OpenSource 标签，并在对应图谱群组中同时呈现。",
   "faq.3.q": "如何打开书签图谱（Bookmark Graph）？",
   "faq.3.a":
-    "点击 Chrome 工具栏中的 FleetMarks 图标，再点击弹窗底部的蓝色 Open Graph 按钮即可进入。在工作台中你可以按标签筛选群组、点击任意节点查看详情，或切换为列表视图。",
+    "点击浏览器工具栏中的 FleetMarks 图标（在 Firefox Android 中从扩展菜单打开），再点击弹窗底部的蓝色 Open Graph 按钮即可进入。在工作台中你可以按标签筛选群组、点击任意节点查看详情，或切换为列表视图。",
   "faq.4.q": "之后可以取消收藏或修改标签吗？",
   "faq.4.a":
     "可以。在已收藏页面重新打开弹窗即可点击 Remove 移除书签、点击标签上的 × 取消标签或继续添加新标签；也可以在书签图谱右侧的节点检视器中随时编辑。",
@@ -145,23 +197,33 @@ window.FLEETMARKS_I18N.zh = {
   "faq.6.q": "如何取消订阅、申请退款或联系支持？",
   "faq.6.a":
     "专业年付版可在续费前随时取消，无任何额外费用；所有 Pro 订单均享受 14 天退款政策。如需账单协助、取消订阅或技术支持，请发送邮件至 tiglapiles@gmail.com。",
+  "faq.7.q": "FleetMarks 支持哪些浏览器和平台？",
+  "faq.7.a":
+    "FleetMarks 官方支持 Google Chrome、Mozilla Firefox（桌面版）、Firefox for Android、Microsoft Edge、Brave，以及 Opera、Vivaldi、Arc 等其他 Chromium 内核浏览器（通过 Chrome 商店安装）。开启 FleetMarks Pro 云同步后，一个账号即可在所有这些浏览器间同步书签。",
 
   // CTA
   "cta.title": "准备好构建你的书签图谱了吗？",
-  "cta.desc": "前往 Chrome 网上应用店安装 FleetMarks，或查看完整图文使用指南。",
-  "cta.btnWebstore": "前往 Chrome 商店安装",
+  "cta.desc": "立即在 Chrome、Firefox、Firefox Android、Edge、Brave 或任意 Chromium 浏览器中安装 FleetMarks，或查看完整图文指南。",
+  "cta.btnWebstore": "Chrome / Brave",
+  "cta.btnFirefox": "Firefox",
+  "cta.btnFirefoxAndroid": "Firefox Android",
+  "cta.btnEdge": "Microsoft Edge",
   "cta.btnHelp": "查看帮助指南",
 
   // Footer
-  "footer.tagline": "面向 Chrome 与 Firefox 的可视化书签管理与知识图谱扩展。",
+  "footer.tagline": "面向 Chrome、Firefox、Firefox Android、Edge、Brave 及 Chromium 浏览器的可视化书签管理与知识图谱扩展。",
   "footer.supportLabel": "技术支持：",
   "footer.home": "首页",
+  "footer.browsers": "支持浏览器",
   "footer.pricing": "定价方案",
   "footer.help": "帮助指南",
   "footer.terms": "服务条款",
   "footer.privacy": "隐私政策",
   "footer.refund": "退款政策",
   "footer.webstore": "Chrome 商店",
+  "footer.firefox": "Firefox 附加组件",
+  "footer.firefoxAndroid": "Firefox Android",
+  "footer.edge": "Edge 加载项",
   "footer.github": "GitHub",
   "footer.license": "MIT 开源协议",
   "footer.copyright": "© 2023–2026 JaneGwaww · FleetMarks",
@@ -171,7 +233,7 @@ window.FLEETMARKS_I18N.zh = {
   "help.breadcrumbHelp": "帮助指南",
   "help.title": "FleetMarks 帮助与使用指南",
   "help.subtitle":
-    "完整图文分步说明，带你快速掌握一键收藏网页、多标签管理、快速搜索与书签图谱探索。",
+    "完整图文分步说明，带你快速掌握在 Chrome、Firefox、Edge、Brave 及 Firefox Android 上一键收藏网页、多标签管理、快速搜索与书签图谱探索。",
   "help.toc1": "1. 保存网页",
   "help.toc2": "2. 管理标签",
   "help.toc3": "3. 搜索书签",
@@ -183,11 +245,11 @@ window.FLEETMARKS_I18N.zh = {
 
   "help.s1.pill": "步骤 01",
   "help.s1.title": "点击 FleetMarks 图标一键保存",
-  "help.s1.desc": "将 FleetMarks 固定到 Chrome 工具栏，浏览网页时随时一键收藏。",
-  "help.s1.b1": "打开 Chrome 右上角扩展程序菜单，将 FleetMarks 固定（Pin）到工具栏。",
+  "help.s1.desc": "将 FleetMarks 固定到 Chrome、Firefox、Edge 或 Brave 工具栏（或在 Firefox Android 扩展菜单中打开），浏览网页时随时一键收藏。",
+  "help.s1.b1": "打开浏览器右上角扩展程序菜单，将 FleetMarks 固定（Pin）到工具栏（在 Firefox Android 中点击 菜单 → 扩展 → FleetMarks）。",
   "help.s1.b2": "在任意网页上点击 FleetMarks 图标，即可自动保存当前页面。",
   "help.s1.b3": "弹窗顶部会显示绿色提示（Saved to FleetMarks!），如误点可立即点击右侧 Remove 撤销。",
-  "help.s1.alt": "特写：点击 Chrome 工具栏上的 FleetMarks 图标",
+  "help.s1.alt": "特写：点击浏览器工具栏上的 FleetMarks 图标",
 
   "help.s2.pill": "步骤 02",
   "help.s2.title": "在弹窗中添加与整理标签",
@@ -215,12 +277,12 @@ window.FLEETMARKS_I18N.zh = {
 
   // Terms of Service
   "terms.title": "服务条款",
-  "terms.updated": "最后更新：2026 年 12 月 22 日",
+  "terms.updated": "最后更新：2026 年 12 月 26 日",
   "terms.intro":
     "欢迎使用 FleetMarks。本服务条款适用于由 JaneGwaww（以下简称“FleetMarks”或“我们”）运营的 FleetMarks 浏览器扩展、可选云同步服务及官方网站。安装或使用 FleetMarks 即表示你同意遵守本条款。",
   "terms.s1.title": "1. 服务说明",
   "terms.s1.p1":
-    "FleetMarks 是一款面向 Chrome 与 Firefox 的本地优先书签管理与知识图谱扩展。核心收藏、多标签分类、即时搜索、书签图谱与列表视图以及浅色/深色主题永久免费提供。",
+    "FleetMarks 是一款面向 Google Chrome、Mozilla Firefox、Firefox for Android、Microsoft Edge、Brave 及其他 Chromium 内核浏览器的本地优先书签管理与知识图谱扩展。核心收藏、多标签分类、即时搜索、书签图谱与列表视图以及浅色/深色主题永久免费提供。",
   "terms.s1.p2":
     "可选的 FleetMarks Pro 付费方案提供跨设备云端同步、书签数据分析及多格式导出与导入（Markdown、CSV、JSON、HTML）等进阶功能。",
   "terms.s2.title": "2. 方案、定价与计费",

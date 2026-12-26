@@ -1,10 +1,13 @@
 # FleetMarks Official Site
 
-Official GitHub Pages website and bilingual (English / 中文) Help Guide for **FleetMarks** — a visual Chrome bookmark manager and local-first bookmark graph extension.
+Official GitHub Pages website and bilingual (English / 中文) Help Guide for **FleetMarks** — a cross-browser visual bookmark manager and local-first bookmark graph extension for Chrome, Firefox, Firefox for Android, Microsoft Edge, Brave, and other Chromium-based browsers.
 
 - **Website:** `https://janegwaww.github.io/fleetmarks-official/`
 - **Help Guide:** `https://janegwaww.github.io/fleetmarks-official/help/`
-- **Chrome Web Store:** https://chromewebstore.google.com/detail/fleetmarks/fjbndejcdmoakifmbilbjnnooiamophd
+- **Chrome Web Store (Chrome, Brave & Chromium browsers):** https://chromewebstore.google.com/detail/fleetmarks/fjbndejcdmoakifmbilbjnnooiamophd
+- **Firefox Add-ons (Desktop):** https://addons.mozilla.org/firefox/addon/fleetmarks/
+- **Firefox for Android:** https://addons.mozilla.org/android/addon/fleetmarks/
+- **Microsoft Edge Add-ons:** https://microsoftedge.microsoft.com/addons/detail/hbealnegklbodjifblkgmhfgcnnlpcfl
 
 ## Project Structure
 
