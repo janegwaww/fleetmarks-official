@@ -24,6 +24,7 @@ window.FLEETMARKS_I18N.zh = {
   "nav.webstore": "Chrome 商店",
   "nav.firefoxAddons": "Firefox 附加组件",
   "nav.edgeAddons": "Edge 加载项",
+  "nav.langLabel": "选择语言",
   "nav.menuLabel": "切换导航菜单",
 
   // Hero

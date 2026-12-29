@@ -24,6 +24,7 @@ window.FLEETMARKS_I18N.en = {
   "nav.webstore": "Chrome Web Store",
   "nav.firefoxAddons": "Firefox Add-ons",
   "nav.edgeAddons": "Edge Add-ons",
+  "nav.langLabel": "Language",
   "nav.menuLabel": "Toggle navigation menu",
 
   // Hero

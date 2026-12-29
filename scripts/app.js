@@ -112,6 +112,10 @@
       btn.setAttribute("aria-pressed", String(isActive));
     });
 
+    document.querySelectorAll(".lang-select").forEach((select) => {
+      select.value = currentLang;
+    });
+
     renderWorkflowStage(activeStepIndex);
     document.dispatchEvent(
       new CustomEvent("fleetmarks:langchange", { detail: { lang: currentLang } })
@@ -150,6 +154,9 @@
   function initLanguageToggle() {
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+    });
+    document.querySelectorAll(".lang-select").forEach((select) => {
+      select.addEventListener("change", () => applyLanguage(select.value));
     });
   }
 

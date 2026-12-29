@@ -24,6 +24,7 @@ window.FLEETMARKS_I18N.ja = {
   "nav.webstore": "Chrome ストア",
   "nav.firefoxAddons": "Firefox アドオン",
   "nav.edgeAddons": "Edge アドオン",
+  "nav.langLabel": "言語を選択",
   "nav.menuLabel": "ナビゲーションメニューを開閉",
 
   // Hero
