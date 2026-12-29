@@ -4,6 +4,7 @@ window.FLEETMARKS_I18N.zh = {
   // Meta titles
   "meta.homeTitle": "FleetMarks — 可视化 Chrome 书签管理与知识图谱扩展",
   "meta.helpTitle": "帮助与使用指南 — FleetMarks",
+  "meta.redeemTitle": "兑换 FleetMarks Pro — FleetMarks",
   "meta.notFoundTitle": "页面未找到 — FleetMarks",
 
   // Navigation
@@ -12,6 +13,7 @@ window.FLEETMARKS_I18N.zh = {
   "nav.privacy": "隐私与特性",
   "nav.faq": "常见问题",
   "nav.help": "帮助指南",
+  "nav.redeem": "兑换码",
   "nav.webstore": "Chrome 商店",
   "nav.menuLabel": "切换导航菜单",
 
@@ -110,11 +112,13 @@ window.FLEETMARKS_I18N.zh = {
   "cta.desc": "前往 Chrome 网上应用店安装 FleetMarks，或查看完整图文使用指南。",
   "cta.btnWebstore": "前往 Chrome 商店安装",
   "cta.btnHelp": "查看帮助指南",
+  "cta.btnRedeem": "兑换 Pro 权益",
 
   // Footer
   "footer.tagline": "面向 Chrome 的可视化书签管理与知识图谱扩展。",
   "footer.home": "首页",
   "footer.help": "帮助指南",
+  "footer.redeem": "兑换 Pro",
   "footer.webstore": "Chrome 商店",
   "footer.github": "GitHub",
   "footer.license": "MIT 开源协议",
@@ -171,5 +175,55 @@ window.FLEETMARKS_I18N.zh = {
   "nf.title": "页面未找到",
   "nf.desc": "你访问的页面不存在，或链接已变更。",
   "nf.home": "返回首页",
-  "nf.help": "查看帮助指南"
+  "nf.help": "查看帮助指南",
+
+  // Redeem Page
+  "redeem.breadcrumb": "兑换 Pro",
+  "redeem.eyebrow": "FleetMarks Pro",
+  "redeem.title": "兑换 FleetMarks Pro 权益",
+  "redeem.subtitle":
+    "使用你的 FleetMarks 云端同步邮箱验证登录后，输入兑换码即可立即激活 Pro，全平台浏览器自动同步。",
+  "redeem.step1": "1. 验证邮箱",
+  "redeem.step2": "2. 输入兑换码",
+  "redeem.step1Heading": "使用邮箱登录",
+  "redeem.step2Heading": "输入你的兑换码",
+  "redeem.emailLabel": "账号邮箱",
+  "redeem.emailHint": "请填写你在扩展「设置 → 云端同步」中使用的同一邮箱。",
+  "redeem.emailPlaceholder": "you@example.com",
+  "redeem.emailError": "请输入正确的邮箱格式，例如 you@example.com。",
+  "redeem.sendCode": "发送登录验证码",
+  "redeem.sending": "发送中...",
+  "redeem.resendCode": "重新发送",
+  "redeem.codeSent": "验证码已发送，请查收邮件。",
+  "redeem.otpLabel": "6 位数字验证码",
+  "redeem.otpHint": "请输入发送到你邮箱的 6 位数字验证码。",
+  "redeem.otpPlaceholder": "123456",
+  "redeem.otpError": "请输入 6 位数字验证码。",
+  "redeem.verify": "验证并继续",
+  "redeem.verifying": "验证中...",
+  "redeem.codeLabel": "兑换码",
+  "redeem.codeHint": "支持字母、数字与连字符，例如 FM-XXXX-XXXX。",
+  "redeem.codePlaceholder": "FM-XXXX-XXXX",
+  "redeem.codeError": "请输入有效的兑换码（4–48 位字母、数字或连字符）。",
+  "redeem.submit": "立即兑换",
+  "redeem.redeeming": "兑换中...",
+  "redeem.switchAccount": "切换账号",
+  "redeem.planLifetime": "PRO · 终身版",
+  "redeem.planAnnual": "PRO · 年付版",
+  "redeem.planFree": "免费版",
+  "redeem.successLifetime":
+    "兑换成功！你的账号已激活终身 Pro 权益。请打开扩展「设置 → 云端同步」，使用同一邮箱登录（或点击刷新状态）即可生效。",
+  "redeem.successAnnual":
+    "兑换成功！你的专业年付有效期至 {date}。请打开扩展「设置 → 云端同步」，使用同一邮箱登录（或点击刷新状态）即可生效。",
+  "redeem.alreadyLifetime":
+    "当前账号已拥有终身 Pro 权益，无需重复兑换。",
+  "redeem.guideTitle": "兑换流程说明",
+  "redeem.guide1Title": "邮箱验证码登录",
+  "redeem.guide1Desc": "无需设置密码，向你的 FleetMarks 云端同步邮箱发送 6 位验证码即可登录。",
+  "redeem.guide2Title": "输入兑换码即刻生效",
+  "redeem.guide2Desc": "提交兑换码后立即为账号开通终身版或年付 Pro 权益。",
+  "redeem.guide3Title": "回到扩展自动同步",
+  "redeem.guide3Desc": "打开扩展「设置 → 云端同步」，登录同一邮箱（或点击刷新状态），所有 Pro 功能即刻解锁。",
+  "redeem.supportNote": "兑换遇到问题？请联系",
+  "redeem.errorLabel": "错误"
 };

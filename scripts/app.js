@@ -1,6 +1,12 @@
 (() => {
   const STORAGE_KEY = "fleetmarks_lang";
   const TRANSLATIONS = window.FLEETMARKS_I18N || {};
+  const SUPPORTED_LANGS = ["en", "zh", "ja"];
+  const HTML_LANG_MAP = {
+    en: "en",
+    zh: "zh-CN",
+    ja: "ja"
+  };
 
   const WORKFLOW_STEPS = [
     {
@@ -32,23 +38,31 @@
   let currentLang = detectInitialLanguage();
   let activeStepIndex = 0;
 
+  function normalizeLang(lang) {
+    if (!lang) return null;
+    const lower = String(lang).toLowerCase();
+    if (lower === "zh" || lower.startsWith("zh-")) return "zh";
+    if (lower === "ja" || lower.startsWith("ja-")) return "ja";
+    if (lower === "en" || lower.startsWith("en-")) return "en";
+    return null;
+  }
+
   function detectInitialLanguage() {
     try {
       const params = new URLSearchParams(window.location.search);
-      const urlLang = params.get("lang");
-      if (urlLang === "zh" || urlLang === "en") {
+      const urlLang = normalizeLang(params.get("lang"));
+      if (urlLang) {
         localStorage.setItem(STORAGE_KEY, urlLang);
         return urlLang;
       }
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved === "zh" || saved === "en") {
+      const saved = normalizeLang(localStorage.getItem(STORAGE_KEY));
+      if (saved) {
         return saved;
       }
     } catch (_) {
       // Ignore storage access errors
     }
-    const browserLang = (navigator.language || "en").toLowerCase();
-    return browserLang.startsWith("zh") ? "zh" : "en";
+    return normalizeLang(navigator.language) || "en";
   }
 
   function t(key) {
@@ -62,8 +76,8 @@
   }
 
   function applyLanguage(lang) {
-    currentLang = lang === "zh" ? "zh" : "en";
-    document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
+    currentLang = SUPPORTED_LANGS.includes(lang) ? lang : "en";
+    document.documentElement.lang = HTML_LANG_MAP[currentLang] || "en";
 
     try {
       localStorage.setItem(STORAGE_KEY, currentLang);
@@ -88,6 +102,10 @@
       el.setAttribute("aria-label", t(el.dataset.i18nAria));
     });
 
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      el.setAttribute("placeholder", t(el.dataset.i18nPlaceholder));
+    });
+
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       const isActive = btn.dataset.lang === currentLang;
       btn.classList.toggle("is-active", isActive);
@@ -95,6 +113,9 @@
     });
 
     renderWorkflowStage(activeStepIndex);
+    document.dispatchEvent(
+      new CustomEvent("fleetmarks:langchange", { detail: { lang: currentLang } })
+    );
   }
 
   function renderWorkflowStage(index) {

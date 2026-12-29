@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-base="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redeem Pro Code — FleetMarks</title>
+  <meta name="description" content="Redeem your FleetMarks Pro code online. Verify your Cloud Sync email and activate Lifetime or Annual Pro immediately across all browsers.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Redeem Pro Code — FleetMarks">
+  <meta property="og:description" content="Sign in with your FleetMarks Cloud Sync email and redeem your Pro code immediately.">
+  <meta property="og:image" content="../assets/help/advantage_3_intuitive_graph.jpeg">
+  <meta name="theme-color" content="#1d4ed8">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body data-title-key="meta.redeemTitle">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <img class="brand-icon" src="../assets/favicon.svg" alt="" width="34" height="34">
+        <span>FleetMarks</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../#advantages" data-i18n="nav.advantages">Advantages</a>
+        <a href="../#how-it-works" data-i18n="nav.howItWorks">How It Works</a>
+        <a href="../#privacy" data-i18n="nav.privacy">Privacy</a>
+        <a href="../#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="../help/" data-i18n="nav.help">Help Guide</a>
+        <a href="./" aria-current="page" data-i18n="nav.redeem">Redeem</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+          <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        </div>
+
+        <a class="btn btn-primary btn-sm header-cta" href="https://chromewebstore.google.com/detail/fleetmarks/fjbndejcdmoakifmbilbjnnooiamophd" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="21.17" y1="8" x2="12" y2="8"></line>
+            <line x1="3.95" y1="6.06" x2="8.54" y2="14"></line>
+            <line x1="10.88" y1="21.94" x2="15.46" y2="14"></line>
+          </svg>
+          <span data-i18n="nav.webstore">Chrome Web Store</span>
+        </a>
+
+        <button type="button" class="mobile-menu-btn" aria-expanded="false" data-i18n-aria="nav.menuLabel" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="redeem-app" data-api-base="https://fleetmarks-sync.jamekuo.workers.dev">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../" data-i18n="help.breadcrumbHome">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="redeem.breadcrumb">Redeem Pro</span>
+        </div>
+
+        <span class="section-eyebrow" data-i18n="redeem.eyebrow">FleetMarks Pro</span>
+        <h1 data-i18n="redeem.title">Redeem Your FleetMarks Pro Code</h1>
+        <p data-i18n="redeem.subtitle">
+          Sign in with your FleetMarks Cloud Sync email, then enter your redeem code to activate Pro immediately across all your browsers.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="redeem-layout">
+          <div class="redeem-card">
+            <nav aria-label="Redemption progress">
+              <ol class="redeem-steps">
+                <li id="step-indicator-1" class="redeem-step is-active" aria-current="step" data-i18n="redeem.step1">1. Verify Email</li>
+                <li id="step-indicator-2" class="redeem-step" data-i18n="redeem.step2">2. Enter Code</li>
+              </ol>
+            </nav>
+
+            <!-- Signed-in account bar -->
+            <div id="redeem-account-bar" class="redeem-account-bar" hidden>
+              <div class="redeem-account-meta">
+                <span id="redeem-account-email" class="redeem-account-email"></span>
+                <span id="redeem-account-plan" class="redeem-plan-pill"></span>
+              </div>
+              <button type="button" id="redeem-switch-btn" class="btn btn-secondary btn-sm" data-i18n="redeem.switchAccount">
+                Switch account
+              </button>
+            </div>
+
+            <!-- Step 1: Email OTP Sign-in -->
+            <div id="redeem-auth-step" class="redeem-step-panel">
+              <h2 id="redeem-step1-heading" class="redeem-card-title" tabindex="-1" data-i18n="redeem.step1Heading">
+                Sign in with your email
+              </h2>
+
+              <form id="redeem-email-form" class="redeem-form" method="POST" action="https://fleetmarks-sync.jamekuo.workers.dev/auth/request-code" aria-labelledby="redeem-step1-heading" novalidate>
+                <div class="form-field">
+                  <label for="redeem-email" class="form-label">
+                    <span data-i18n="redeem.emailLabel">Account Email</span>
+                    <span class="form-required" aria-hidden="true">*</span>
+                  </label>
+                  <span id="redeem-email-hint" class="form-hint" data-i18n="redeem.emailHint">
+                    Use the same email you sign in with under FleetMarks Settings → Cloud Sync.
+                  </span>
+                  <input
+                    id="redeem-email"
+                    name="email"
+                    type="email"
+                    class="form-input"
+                    required
+                    autocomplete="email"
+                    autocorrect="off"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    enterkeyhint="next"
+                    aria-describedby="redeem-email-hint"
+                    data-error="redeem-email-error"
+                    data-i18n-placeholder="redeem.emailPlaceholder"
+                    placeholder="you@example.com"
+                  >
+                  <div id="redeem-email-error" class="form-error">
+                    <span role="img" data-i18n-aria="redeem.errorLabel" aria-label="Error">⚠</span>
+                    <span data-i18n="redeem.emailError">Enter an email address in the format you@example.com.</span>
+                  </div>
+                </div>
+
+                <div class="redeem-form-actions">
+                  <button type="submit" id="redeem-send-btn" class="btn btn-primary redeem-submit-btn" data-i18n="redeem.sendCode">
+                    Send Verification Code
+                  </button>
+                </div>
+              </form>
+
+              <form id="redeem-otp-form" class="redeem-form redeem-otp-form" method="POST" action="https://fleetmarks-sync.jamekuo.workers.dev/auth/verify-code" aria-labelledby="redeem-otp-label" hidden novalidate>
+                <div class="form-field">
+                  <label id="redeem-otp-label" for="redeem-otp" class="form-label">
+                    <span data-i18n="redeem.otpLabel">6-Digit Verification Code</span>
+                    <span class="form-required" aria-hidden="true">*</span>
+                  </label>
+                  <span id="redeem-otp-hint" class="form-hint" data-i18n="redeem.otpHint">
+                    Enter the 6-digit code sent to your email.
+                  </span>
+                  <input
+                    id="redeem-otp"
+                    name="code"
+                    type="text"
+                    class="form-input form-input-mono"
+                    inputmode="numeric"
+                    pattern="\d{6}"
+                    maxlength="6"
+                    required
+                    autocomplete="one-time-code"
+                    autocorrect="off"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    enterkeyhint="done"
+                    aria-describedby="redeem-otp-hint"
+                    data-error="redeem-otp-error"
+                    data-i18n-placeholder="redeem.otpPlaceholder"
+                    placeholder="123456"
+                  >
+                  <div id="redeem-otp-error" class="form-error">
+                    <span role="img" data-i18n-aria="redeem.errorLabel" aria-label="Error">⚠</span>
+                    <span data-i18n="redeem.otpError">Enter the 6-digit numeric verification code.</span>
+                  </div>
+                </div>
+
+                <div class="redeem-form-actions">
+                  <button type="submit" id="redeem-verify-btn" class="btn btn-primary redeem-submit-btn" data-i18n="redeem.verify">
+                    Verify &amp; Continue
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Step 2: Redeem Code -->
+            <div id="redeem-code-step" class="redeem-step-panel" hidden>
+              <h2 id="redeem-step2-heading" class="redeem-card-title" tabindex="-1" data-i18n="redeem.step2Heading">
+                Enter your redeem code
+              </h2>
+
+              <form id="redeem-code-form" class="redeem-form" method="POST" action="https://fleetmarks-sync.jamekuo.workers.dev/v1/redeem" aria-labelledby="redeem-step2-heading" novalidate>
+                <div class="form-field">
+                  <label for="redeem-code" class="form-label">
+                    <span data-i18n="redeem.codeLabel">Redeem Code</span>
+                    <span class="form-required" aria-hidden="true">*</span>
+                  </label>
+                  <span id="redeem-code-hint" class="form-hint" data-i18n="redeem.codeHint">
+                    Format: letters, numbers, and hyphens (e.g. FM-XXXX-XXXX).
+                  </span>
+                  <input
+                    id="redeem-code"
+                    name="redeem_code"
+                    type="text"
+                    class="form-input form-input-mono form-input-upper"
+                    pattern="[A-Za-z0-9][A-Za-z0-9_\-]{3,47}"
+                    minlength="4"
+                    maxlength="48"
+                    required
+                    autocomplete="off"
+                    autocorrect="off"
+                    autocapitalize="characters"
+                    spellcheck="false"
+                    enterkeyhint="done"
+                    aria-describedby="redeem-code-hint"
+                    data-error="redeem-code-error"
+                    data-i18n-placeholder="redeem.codePlaceholder"
+                    placeholder="FM-XXXX-XXXX"
+                  >
+                  <div id="redeem-code-error" class="form-error">
+                    <span role="img" data-i18n-aria="redeem.errorLabel" aria-label="Error">⚠</span>
+                    <span data-i18n="redeem.codeError">Enter a valid redeem code (4–48 letters, numbers, or hyphens).</span>
+                  </div>
+                </div>
+
+                <div class="redeem-form-actions">
+                  <button type="submit" id="redeem-submit-btn" class="btn btn-primary redeem-submit-btn" data-i18n="redeem.submit">
+                    Redeem Pro
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Status / Feedback Banner -->
+            <div id="redeem-status" class="redeem-status" role="status" aria-live="polite" hidden></div>
+          </div>
+
+          <aside class="redeem-guide" aria-labelledby="redeem-guide-title">
+            <h2 id="redeem-guide-title" data-i18n="redeem.guideTitle">How redemption works</h2>
+            <ol class="redeem-guide-list">
+              <li>
+                <span class="step-badge" aria-hidden="true">1</span>
+                <div>
+                  <h3 data-i18n="redeem.guide1Title">Verify with email OTP</h3>
+                  <p data-i18n="redeem.guide1Desc">No password required. We send a 6-digit login code to your FleetMarks Cloud Sync email.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-badge" aria-hidden="true">2</span>
+                <div>
+                  <h3 data-i18n="redeem.guide2Title">Activate Pro instantly</h3>
+                  <p data-i18n="redeem.guide2Desc">Submit your redeem code to unlock Lifetime or Annual Pro immediately on your account.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-badge" aria-hidden="true">3</span>
+                <div>
+                  <h3 data-i18n="redeem.guide3Title">Sync inside the extension</h3>
+                  <p data-i18n="redeem.guide3Desc">Open FleetMarks Settings → Cloud Sync, sign in with the same email (or click Refresh status), and all Pro features unlock right away.</p>
+                </div>
+              </li>
+            </ol>
+
+            <p class="redeem-support-note">
+              <span data-i18n="redeem.supportNote">Need help with a code? Email</span>
+              <a href="mailto:tiglapiles@gmail.com">tiglapiles@gmail.com</a>
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <img class="brand-icon" src="../assets/favicon.svg" alt="" width="28" height="28">
+          <span>FleetMarks</span>
+        </a>
+        <span class="footer-copy" data-i18n="footer.tagline">Visual bookmark manager and knowledge graph for Chrome.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="../" data-i18n="footer.home">Home</a>
+        <a href="../help/" data-i18n="footer.help">Help Guide</a>
+        <a href="./" data-i18n="footer.redeem">Redeem Pro</a>
+        <a href="https://chromewebstore.google.com/detail/fleetmarks/fjbndejcdmoakifmbilbjnnooiamophd" target="_blank" rel="noopener noreferrer" data-i18n="footer.webstore">Chrome Web Store</a>
+        <a href="https://github.com/janegwaww/fleetmarks-official" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a>
+        <a href="https://github.com/janegwaww/fleetmarks-official/blob/master/LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="footer.license">MIT License</a>
+        <span class="footer-copy" data-i18n="footer.copyright">© 2023–2026 JaneGwaww · FleetMarks</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/i18n/en.js" defer></script>
+  <script src="../scripts/i18n/zh.js" defer></script>
+  <script src="../scripts/i18n/ja.js" defer></script>
+  <script src="../scripts/app.js" defer></script>
+  <script src="../scripts/redeem.js" defer></script>
+</body>
+</html>

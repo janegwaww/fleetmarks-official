@@ -4,6 +4,7 @@ window.FLEETMARKS_I18N.en = {
   // Meta titles
   "meta.homeTitle": "FleetMarks — Visual Bookmark Manager & Knowledge Graph for Chrome",
   "meta.helpTitle": "Help & User Guide — FleetMarks",
+  "meta.redeemTitle": "Redeem Pro Code — FleetMarks",
   "meta.notFoundTitle": "Page Not Found — FleetMarks",
 
   // Navigation
@@ -12,6 +13,7 @@ window.FLEETMARKS_I18N.en = {
   "nav.privacy": "Privacy",
   "nav.faq": "FAQ",
   "nav.help": "Help Guide",
+  "nav.redeem": "Redeem",
   "nav.webstore": "Chrome Web Store",
   "nav.menuLabel": "Toggle navigation menu",
 
@@ -112,11 +114,13 @@ window.FLEETMARKS_I18N.en = {
     "Install FleetMarks from the Chrome Web Store or explore the full illustrated Help Guide.",
   "cta.btnWebstore": "Install from Chrome Web Store",
   "cta.btnHelp": "View Help Guide",
+  "cta.btnRedeem": "Redeem Pro Code",
 
   // Footer
   "footer.tagline": "Visual bookmark manager and knowledge graph for Chrome.",
   "footer.home": "Home",
   "footer.help": "Help Guide",
+  "footer.redeem": "Redeem Pro",
   "footer.webstore": "Chrome Web Store",
   "footer.github": "GitHub",
   "footer.license": "MIT License",
@@ -177,5 +181,55 @@ window.FLEETMARKS_I18N.en = {
   "nf.title": "Page not found",
   "nf.desc": "The page you are looking for does not exist or may have moved.",
   "nf.home": "Back to Home",
-  "nf.help": "Open Help Guide"
+  "nf.help": "Open Help Guide",
+
+  // Redeem Page
+  "redeem.breadcrumb": "Redeem Pro",
+  "redeem.eyebrow": "FleetMarks Pro",
+  "redeem.title": "Redeem Your FleetMarks Pro Code",
+  "redeem.subtitle":
+    "Sign in with your FleetMarks Cloud Sync email, then enter your redeem code to activate Pro immediately across all your browsers.",
+  "redeem.step1": "1. Verify Email",
+  "redeem.step2": "2. Enter Code",
+  "redeem.step1Heading": "Sign in with your email",
+  "redeem.step2Heading": "Enter your redeem code",
+  "redeem.emailLabel": "Account Email",
+  "redeem.emailHint": "Use the same email you sign in with under FleetMarks Settings → Cloud Sync.",
+  "redeem.emailPlaceholder": "you@example.com",
+  "redeem.emailError": "Enter an email address in the format you@example.com.",
+  "redeem.sendCode": "Send Verification Code",
+  "redeem.sending": "Sending...",
+  "redeem.resendCode": "Resend code",
+  "redeem.codeSent": "Verification code sent. Please check your inbox.",
+  "redeem.otpLabel": "6-Digit Verification Code",
+  "redeem.otpHint": "Enter the 6-digit code sent to your email.",
+  "redeem.otpPlaceholder": "123456",
+  "redeem.otpError": "Enter the 6-digit numeric verification code.",
+  "redeem.verify": "Verify & Continue",
+  "redeem.verifying": "Verifying...",
+  "redeem.codeLabel": "Redeem Code",
+  "redeem.codeHint": "Format: letters, numbers, and hyphens (e.g. FM-XXXX-XXXX).",
+  "redeem.codePlaceholder": "FM-XXXX-XXXX",
+  "redeem.codeError": "Enter a valid redeem code (4–48 letters, numbers, or hyphens).",
+  "redeem.submit": "Redeem Pro",
+  "redeem.redeeming": "Redeeming...",
+  "redeem.switchAccount": "Switch account",
+  "redeem.planLifetime": "PRO · Lifetime",
+  "redeem.planAnnual": "PRO · Annual",
+  "redeem.planFree": "Free Plan",
+  "redeem.successLifetime":
+    "Success! Lifetime Pro is now active on your account. Open FleetMarks Settings → Cloud Sync and sign in (or click Refresh status) to sync.",
+  "redeem.successAnnual":
+    "Success! Annual Pro is active until {date}. Open FleetMarks Settings → Cloud Sync and sign in (or click Refresh status) to sync.",
+  "redeem.alreadyLifetime":
+    "Lifetime Pro is already active on this account — no further redemption is needed.",
+  "redeem.guideTitle": "How redemption works",
+  "redeem.guide1Title": "Verify with email OTP",
+  "redeem.guide1Desc": "No password required. We send a 6-digit login code to your FleetMarks Cloud Sync email.",
+  "redeem.guide2Title": "Activate Pro instantly",
+  "redeem.guide2Desc": "Submit your redeem code to unlock Lifetime or Annual Pro immediately on your account.",
+  "redeem.guide3Title": "Sync inside the extension",
+  "redeem.guide3Desc": "Open FleetMarks Settings → Cloud Sync, sign in with the same email (or click Refresh status), and all Pro features unlock right away.",
+  "redeem.supportNote": "Need help with a code? Email",
+  "redeem.errorLabel": "Error"
 };

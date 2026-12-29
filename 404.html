@@ -28,6 +28,11 @@
       background: linear-gradient(180deg, #f3f8fe 0%, #ffffff 100%);
       text-align: center;
     }
+    :lang(ja) body,
+    body:lang(ja) {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto,
+        "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    }
     .card {
       max-width: 480px;
       width: 100%;
@@ -102,7 +107,8 @@
 
       let lang = "en";
       try {
-        lang = localStorage.getItem("fleetmarks_lang") || (navigator.language || "").toLowerCase();
+        const urlLang = new URLSearchParams(window.location.search).get("lang");
+        lang = (urlLang || localStorage.getItem("fleetmarks_lang") || navigator.language || "en").toLowerCase();
       } catch (_) {}
       if (lang.startsWith("zh")) {
         document.documentElement.lang = "zh-CN";
@@ -111,6 +117,13 @@
         document.getElementById("nf-desc").textContent = "你访问的页面不存在，或链接已变更。";
         document.getElementById("nf-home").textContent = "返回首页";
         document.getElementById("nf-help").textContent = "查看帮助指南";
+      } else if (lang.startsWith("ja")) {
+        document.documentElement.lang = "ja";
+        document.title = "ページが見つかりません — FleetMarks";
+        document.getElementById("nf-title").textContent = "ページが見つかりません";
+        document.getElementById("nf-desc").textContent = "お探しのページは存在しないか、移動した可能性があります。";
+        document.getElementById("nf-home").textContent = "ホームに戻る";
+        document.getElementById("nf-help").textContent = "ヘルプガイドを見る";
       }
     })();
   </script>
